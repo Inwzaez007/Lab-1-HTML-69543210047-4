@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <!-- ส่วนข้อมูลเบื้องหลังของเว็บ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เว็บไซต์แนะนำตัวเอง </title>
+</head>
+<body>
+
+    <!-- ส่วนหัวของเว็บไซต์ (Header) -->
+    
+    <header>
+        <!-- มีชื่อของคุณใน <h1> -->
+        <h1>[กอบุญ นันตาบุตร]</h1>
+        <p>ยินดีต้อนรับเข้าสู่เว็บไซต์แนะนำตัวเองของผม</p>
+    </header>
+
+    <!-- <nav> -->
+    <nav>
+        <a href="#about">แนะนำตัว</a> | 
+        <a href="#schedule">ตารางเรียน</a> | 
+        <a href="#contact">ติดต่อฉัน</a>
+    </nav>
+
+    <!-- ใช้ <main> -->
+    <main>
+        
+        <section id="about">
+            <h2>ข้อมูลส่วนตัว (About Me)</h2>
+            <p>
+                สวัสดีครับ! ผมชื่อ <strong>[กอบุญ นันตาบตร]</strong> ขณะนี้กำลังศึกษาอยู่ที่ <em><strong> มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา(ดอยสะเก็ด) </em></strong> คณะ วิศวกรรมศาสตร์ สาขาวิชา วศ.บ.วิศวกรรมซอฟต์แวร์ ปีที่ 1
+            </p>
+            
+            <img src="64209010004.webp" alt="รูปถ่ายทางการของ [กอบุญ นันตาบตร]" width="300" height="350">
+            
+            <h3>ความสนใจ</h3>
+            <ul>
+                <li>สนใจในArtificial Intelligence หรือ Ai นั้นเอง เพราะมันพัฒนาอย่างรวดเร็วและมีศักยภาพในการเปลี่ยนแปลงโลก</li>
+                <li>สนใจในการพัฒนาเกมคอมพิวเตอร์ การปั้นโมเดล 3D </li>
+                <li>สนใจในการเรียนรู้และพัฒนาทักษะใหม่ ๆ อย่างต่อเนื่อง</li>
+            </ul>
+        </section>
+        
+        <section id="schedule">
+            <h2>ข้อมูลส่วนตัว</h2>
+            <p>ข้อมูลทั่วไปเกี่ยวกับผม</p>
+
+            <table border="1" cellpadding="8" cellspacing="0" width="50%">
+                <thead>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ชื่อ-นามสกุล</td>
+                        <td>กอบุญ นันตาบุตร</td>
+                    </tr>
+                    <tr>
+                        <td>ชื่อเล่น</td>
+                        <td>กอบุญ</td>
+                    </tr>
+                    <tr>
+                        <td>อายุ</td>
+                        <td>21</td>
+                    </tr>
+                    <tr>
+                        <td>วัน/เดือน/ปีเกิด</td>
+                        <td>18/03/2005</td>
+                    </tr>
+                    <tr>
+                        <td>อาหารที่ชอบ</td>
+                        <td>กระเพราะหมูกรอบ ไข่เจียว ลาบเหลือ,อีสาน</td>
+                    </tr>
+                    <tr>
+                        <td>แนวเกมที่ชอบ</td>
+                        <td>เกมแนว Action, Adventure, Open World, Survival Horror</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>ติดต่อฉัน (Contact Me)</h2>
+            <form action="#" method="POST">
+                <div>
+                    <label for="username">ชื่อผู้ส่ง (text):</label><br>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <br>
+                <div>
+                    <label for="useremail">อีเมลสำหรับติดต่อกลับ (email):</label><br>
+                    <input type="email" id="useremail" name="useremail" required>
+                </div>
+                <br>
+                <div>
+                    <label for="usermessage">ข้อความหรือข้อเสนอแนะ (textarea):</label><br>
+                    <textarea id="usermessage" name="usermessage" rows="5" required></textarea>
+                </div>
+                <br>
+                <button type="submit">บันทึกข้อมูล</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>ลิขสิทธิ์ &copy; 2026 | พัฒนาโดย กอบุญ นันตาบุตร นักศึกษามหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา</p>
+        <p>
+            ช่องทางโซเชียลมีเดีย: 
+            <!-- [เงื่อนไขที่ 8] มีลิงก์ <a> ไปยัง Social Media และระบุแอตทริบิวต์ target="_blank" เพื่อเปิดแท็บใหม่ -->
+            <a href="https://github.com/Inwzaez007" target="_blank">GitHub ของฉัน</a> | 
+            <a href="https://www.facebook.com/korboon.nantaboot" target="_blank">Facebook ของฉัน</a>
+        </p>
+    </footer>
+
+</body>
+</html>
