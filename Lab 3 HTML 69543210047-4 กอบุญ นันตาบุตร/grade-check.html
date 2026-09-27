@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตรวจเกรด</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        input {
+            padding: 8px;
+            width: 180px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: #18a9e8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #output {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #111;
+            color: white;
+            width: 300px;
+            border-radius: 5px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>โปรแกรมตรวจเกรด</h2>
+
+    <input type="number" id="score" min="0" max="100"
+           placeholder="กรอกคะแนน">
+
+    <button onclick="checkGrade()">ตรวจสอบ</button>
+
+    <div id="output">กรุณากรอกคะแนน</div>
+
+    <script>
+
+        function checkGrade() {
+
+            let score = Number(document.getElementById("score").value);
+            let grade;
+            let result;
+
+            if (score >= 80) {
+                grade = "เกรด A";
+            }
+            else if (score >= 70) {
+                grade = "เกรด B";
+            }
+            else if (score >= 60) {
+                grade = "เกรด C";
+            }
+            else if (score >= 50) {
+                grade = "เกรด D";
+            }
+            else {
+                grade = "เกรด F";
+            }
+
+            if (score >= 50) {
+                result = "ผลสอบ: ผ่าน";
+            }
+            else {
+                result = "ผลสอบ: ไม่ผ่าน";
+            }
+
+            let message = "คะแนนที่ได้: " + score +
+                          "\n" + grade +
+                          "\n" + result;
+
+            document.getElementById("output").innerText = message;
+
+            console.log("คะแนนที่ได้: " + score);
+            console.log(grade);
+            console.log(result);
+        }
+
+    </script>
+
+</body>
+</html>

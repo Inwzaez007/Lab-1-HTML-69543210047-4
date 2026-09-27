@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตรวจเกรดด้วย Switch</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        input {
+            padding: 8px;
+            width: 180px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: #18a9e8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #outputBox {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #111;
+            color: white;
+            width: 320px;
+            border-radius: 5px;
+            line-height: 1.6;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>การตรวจสอบเกรด</h2>
+
+    <input type="number" id="score" min="0" max="100"
+           placeholder="กรอกคะแนน">
+
+    <button onclick="checkGrade()">ตรวจสอบ</button>
+
+    <div id="outputBox">กรุณากรอกคะแนน</div>
+
+    <script>
+
+        function checkGrade() {
+
+            let score = Number(document.getElementById("score").value);
+            let grade;
+            let result;
+            let description;
+
+            if (score >= 80) {
+                grade = "A";
+            }
+            else if (score >= 70) {
+                grade = "B";
+            }
+            else if (score >= 60) {
+                grade = "C";
+            }
+            else if (score >= 50) {
+                grade = "D";
+            }
+            else {
+                grade = "F";
+            }
+
+            if (score >= 50) {
+                result = "ผ่าน";
+            }
+            else {
+                result = "ไม่ผ่าน";
+            }
+
+            switch (grade) {
+                case "A":
+                    description = "ยอดเยี่ยมมาก";
+                    break;
+
+                case "B":
+                    description = "ดีมาก รักษามาตรฐานไว้";
+                    break;
+
+                case "C":
+                    description = "ผ่านเกณฑ์ระดับดี";
+                    break;
+
+                case "D":
+                    description = "พอใช้ แต่ควรพัฒนาเพิ่ม";
+                    break;
+
+                case "F":
+                    description = "ต้องลงทะเบียนเรียนใหม่";
+                    break;
+
+                default:
+                    description = "ไม่พบข้อมูล";
+            }
+
+            let message =
+                "คะแนนที่สุ่มได้: " + score + "\n" +
+                "เกรด: " + grade + "\n" +
+                "ผลสอบ: " + result + "\n" +
+                "คำอธิบาย: " + description;
+
+            document.getElementById("outputBox").innerText = message;
+
+            console.log("คะแนน: " + score);
+            console.log("เกรด: " + grade);
+            console.log("ผลสอบ: " + result);
+            console.log("คำอธิบาย: " + description);
+        }
+
+    </script>
+
+</body>
+</html>
